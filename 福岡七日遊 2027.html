@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>福岡七日遊 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFCF6;--ink:#3E3A39;--coral:#F2A497;--yellow:#F6D27A;--sky:#A8D3E6;--green:#B9DAA5;--b:3px solid var(--ink);--r:22px;box-sizing:border-box}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--paper);color:var(--ink);font-family:"Huninn","PingFang TC","Noto Sans TC",sans-serif;line-height:1.7;font-size:16px;padding-top:calc(58px + env(safe-area-inset-top,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--paper);border-bottom:var(--b);padding:env(safe-area-inset-top,0px) 10px 0;display:flex;gap:8px;overflow-x:auto;align-items:center;height:calc(58px + env(safe-area-inset-top,0px))}
+nav a{flex:none;color:var(--ink);text-decoration:none;border:var(--b);border-radius:99px;padding:3px 14px;background:var(--yellow);font-size:15px}
+nav a:nth-child(4n+2){background:var(--sky)}nav a:nth-child(4n+3){background:var(--green)}nav a:nth-child(4n){background:var(--coral)}
+main{max-width:720px;margin:0 auto;padding:0 16px 40px}
+section{margin-top:34px}
+h2{font-size:24px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+h2 svg{width:38px;height:38px;flex:none}
+.card{background:#fff;border:var(--b);border-radius:var(--r);padding:16px}
+.hero{margin-top:18px;background:var(--sky);border:var(--b);border-radius:30px;overflow:hidden;text-align:center}
+.hero svg{display:block;width:100%;height:auto}
+.hero .t{background:var(--paper);border-top:var(--b);padding:16px 12px 20px}
+.hero h1{font-size:30px;line-height:1.3}
+.hero p{font-size:15px}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.cd div{background:var(--yellow);border:var(--b);border-radius:16px;min-width:68px;padding:4px 8px}
+.cd b{display:block;font-size:28px;line-height:1.2}.cd span{font-size:13px}
+.flights{display:grid;gap:14px}
+.fl h3{font-size:19px;display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.fl .dot{width:16px;height:16px;border:var(--b);border-radius:50%;flex:none}
+.leg{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:3px dashed var(--ink);padding:8px 0 0;margin-top:8px;font-size:15px}
+.leg b{font-size:20px}.leg small{display:block;font-size:13px}
+.code{background:var(--paper);border:var(--b);border-radius:99px;padding:0 10px;font-size:14px;white-space:nowrap}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px}
+.tabs button{flex:none;font:inherit;color:var(--ink);background:#fff;border:var(--b);border-radius:18px;padding:4px 12px;text-align:center;line-height:1.3;cursor:pointer}
+.tabs button small{display:block;font-size:12px}
+.tabs button[aria-selected=true]{background:var(--coral)}
+.day-h{display:flex;gap:10px;align-items:center;margin:6px 0 14px}
+.day-h h3{font-size:21px;line-height:1.3}
+.day-h span{background:var(--green);border:var(--b);border-radius:99px;padding:0 12px;font-size:14px;white-space:nowrap}
+.tl{list-style:none;padding:0 0 0 22px;position:relative}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;border-left:3px dashed var(--ink)}
+.tl li{position:relative;background:#fff;border:var(--b);border-radius:18px;padding:10px 14px;margin-bottom:12px}
+.tl li:before{content:"";position:absolute;left:-23px;top:16px;width:14px;height:14px;background:var(--yellow);border:var(--b);border-radius:50%}
+.tl li.must{background:#FFF3D0}.tl li.must:before{background:var(--coral)}
+.tm{font-size:14px;margin-right:4px}
+.tl b{font-size:17px}
+.tl p{font-size:14px;margin-top:2px}
+.tg{display:inline-block;border:2px solid var(--ink);border-radius:99px;padding:0 9px;font-size:12px;margin-right:4px;line-height:1.6;vertical-align:middle}
+.t-air,.t-ferry{background:var(--sky)}.t-train,.t-walk{background:var(--green)}.t-bus,.t-shop{background:var(--yellow)}.t-car,.t-food{background:var(--coral)}
+.mustb{background:var(--coral);border:2px solid var(--ink);border-radius:8px;padding:0 8px;font-size:12px;margin-left:4px;vertical-align:middle}
+.stay{display:grid;gap:14px}
+.stay h3{font-size:18px}.stay p{font-size:14px}
+.stay .d{display:inline-block;background:var(--sky);border:2px solid var(--ink);border-radius:99px;padding:0 10px;font-size:13px;margin-bottom:4px}
+.ck{list-style:none;padding:0;display:grid;gap:8px}
+.ck label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:var(--b);border-radius:16px;padding:8px 12px;cursor:pointer}
+.ck input{appearance:none;-webkit-appearance:none;flex:none;width:26px;height:26px;border:var(--b);border-radius:9px;background:var(--paper);margin-top:1px;cursor:pointer;display:grid;place-content:center}
+.ck input:checked{background:var(--green)}
+.ck input:checked:after{content:"";width:6px;height:12px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ck input:checked+span{text-decoration:line-through;opacity:.55}
+.prog{height:16px;border:var(--b);border-radius:99px;background:#fff;overflow:hidden;margin-bottom:12px}
+.prog i{display:block;height:100%;width:0;background:var(--yellow);border-right:var(--b);transition:width .3s}
+.grp{display:grid;gap:14px}
+.grp h3{font-size:17px;margin-bottom:8px}
+footer{text-align:center;font-size:14px;padding:10px 16px 30px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.prog i{transition:none}}
+@media(min-width:640px){.flights,.stay,.grp{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-plane" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/><path d="M8 22l24-8-4 4 2 3-5 1-4 6-3-1 1-6-6-1z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-map" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/><path d="M20 9a7 7 0 0 0-7 7c0 6 7 14 7 14s7-8 7-14a7 7 0 0 0-7-7z" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/><circle cx="20" cy="16" r="2.5" fill="#FFFCF6"/></symbol>
+<symbol id="i-check" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/><path d="M11 21l6 6 12-13" fill="none" stroke="#3E3A39" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-home" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/><path d="M9 21l11-9 11 9v9H9z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/><rect x="17" y="23" width="6" height="7" fill="#F6D27A" stroke="#3E3A39" stroke-width="2"/></symbol>
+<symbol id="i-bag" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/><rect x="10" y="14" width="20" height="16" rx="4" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/><path d="M16 14v-3h8v3" fill="none" stroke="#3E3A39" stroke-width="2.5"/></symbol>
+</defs>
+</svg>
+
+<nav aria-label="主選單">
+<a href="#top">首頁</a><a href="#flights">航班</a><a href="#days">行程</a><a href="#stay">住宿</a><a href="#before">出發前</a><a href="#pack">行李</a>
+</nav>
+
+<main id="top">
+<div class="hero">
+<svg viewBox="0 0 400 250" role="img" aria-label="福岡塔、飛機、鳥居與海浪的插圖">
+<rect width="400" height="250" fill="#A8D3E6"/>
+<circle cx="322" cy="62" r="30" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+<g fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"><path d="M30 80h70a14 14 0 0 0 0-28 18 18 0 0 0-34-4 16 16 0 0 0-36 32z"/><path d="M250 138h60a11 11 0 0 0 0-22 14 14 0 0 0-27-3 13 13 0 0 0-33 25z"/></g>
+<g stroke="#3E3A39" stroke-width="3" stroke-linejoin="round">
+<path d="M60 214l10-8 10 8z" fill="#B9DAA5"/>
+<path d="M0 190q60-30 120-8t120-6 160 14v60H0z" fill="#B9DAA5"/>
+<path d="M0 220q50-12 100 0t100 0 100 0 100 0v30H0z" fill="#A8D3E6"/>
+<path d="M200 60l16 130h-32z" fill="#F2A497"/>
+<path d="M200 60l6 48h-12z" fill="#FFFCF6"/>
+<path d="M190 110h20l4 28h-28z" fill="#F6D27A"/>
+<path d="M186 150h28l2 22h-32z" fill="#FFFCF6"/>
+<path d="M200 60V38" fill="none"/>
+</g>
+<g fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"><path d="M10 232q10-8 20 0t20 0 20 0M230 238q10-8 20 0t20 0 20 0"/></g>
+<g stroke="#3E3A39" stroke-width="3" stroke-linejoin="round">
+<path d="M290 214v-52M342 214v-52" fill="none" stroke-width="8"/>
+<path d="M276 160q31 10 80 0l-6-14q-34 8-68 0z" fill="#F2A497"/>
+<path d="M286 176h60" fill="none"/>
+</g>
+<g transform="translate(60 120) rotate(-8)" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round">
+<ellipse cx="38" cy="0" rx="44" ry="12" fill="#FFFCF6"/>
+<path d="M30 -2l-26 -26 14 0 30 24z" fill="#F2A497"/>
+<path d="M30 4l-22 22 12 0 26-20z" fill="#F2A497"/>
+<path d="M-2 -4l-8 -14 10 0 10 12z" fill="#F6D27A"/>
+<circle cx="62" cy="-2" r="3" fill="#A8D3E6"/><circle cx="52" cy="-2" r="3" fill="#A8D3E6"/><circle cx="72" cy="-1" r="3" fill="#A8D3E6"/>
+</g>
+</svg>
+<div class="t">
+<h1>福岡七日遊</h1>
+<p>2027/1/15 – 1/22 · 太宰府・門司港・糸島・別府・湯布院</p>
+<div class="cd" id="cd" aria-live="polite"></div>
+<p id="cdnote" style="margin-top:8px;font-size:14px"></p>
+</div>
+</div>
+
+<section id="flights">
+<h2><svg><use href="#i-plane"/></svg>航班資訊</h2>
+<div class="flights" id="flightList"></div>
+</section>
+
+<section id="days">
+<h2><svg><use href="#i-map"/></svg>每日行程</h2>
+<div class="tabs" id="tabs" role="tablist" aria-label="選擇日期"></div>
+<div id="day" role="tabpanel"></div>
+</section>
+
+<section id="stay">
+<h2><svg><use href="#i-home"/></svg>住宿資訊</h2>
+<div class="stay" id="stayList"></div>
+</section>
+
+<section id="before">
+<h2><svg><use href="#i-check"/></svg>出發前清單</h2>
+<div class="prog"><i id="p-before"></i></div>
+<ul class="ck" id="l-before"></ul>
+</section>
+
+<section id="pack">
+<h2><svg><use href="#i-bag"/></svg>行李清單</h2>
+<div class="prog"><i id="p-pack"></i></div>
+<div class="grp" id="packList"></div>
+</section>
+</main>
+<footer>🌸 旅途愉快，吃好玩好平安回家 🌸</footer>
+
+<script>
+const T={air:["飛機","t-air"],train:["電車","t-train"],bus:["巴士","t-bus"],ferry:["渡輪","t-ferry"],car:["租車","t-car"],walk:["步行","t-walk"],food:["用餐","t-food"],shop:["逛街","t-shop"]};
+const FL=[
+["ChingEn","#F2A497",[["1/15","桃園 → 福岡","14:45","18:00","JX840"],["1/22","福岡 → 桃園","19:10","20:50","JX841"]]],
+["Cos","#F6D27A",[["1/15","桃園 → 福岡","14:45","18:00","JX840"],["1/19","福岡 → 桃園","19:10","20:50","JX841"]]],
+["Mori","#A8D3E6",[["1/15","大阪伊丹 → 福岡","14:25","15:45","NH425"],["1/22","福岡 → 桃園","11:40","13:45","CI139"]]]
+];
+const D=[
+{d:"1/15",w:"五",t:"抵達福岡",s:"到達、晚餐、補貨",i:[
+["15:45","Mori 抵達福岡","NH425 先到，趕去買伴手禮",["air"]],
+["","呂茵琦幸福買努努雞","",["shop"]],
+["18:00","ChingEn、Cos 抵達","JX840 降落，與 Mori 會合",["air"]],
+["晚餐","人形町今半","",["food"],1],
+["","逛 Donki","",["shop"]]]},
+{d:"1/16",w:"六",t:"太宰府・市區",s:"太宰府與天神",i:[
+["上午","搭車到太宰府站","車程約 44 分鐘",["train"]],
+["","太宰府、表參道","吃梅枝餅、星巴克拍照",["walk","food"],1],
+["","回市區","車程約 37 分鐘",["train"]],
+["13:30","白金茶房（鬆餅）","已訂位",["food"]],
+["下午","天神地下街爆炸逛街","",["shop"]],
+["晚餐","牛腸鍋 前田屋","",["food"]]]},
+{d:"1/17",w:"日",t:"門司港",s:"港口散步與燒咖哩",i:[
+["","搭 JR 到門司港車站","",["train"]],
+["","搭船 5 分鐘到唐戶市場","",["ferry"],1],
+["","散步回來","步行約 15 分鐘",["walk"]],
+["","門司港附近晃晃","",["walk"]],
+["午餐","吃燒咖哩","記得早點去吃",["food"],1],
+["","小倉城","",["train","walk"]],
+["晚上","回飯店","如果餓可以吃拉麵",["food"]]]},
+{d:"1/18",w:"一",t:"糸島一日遊",s:"海岸風景",i:[
+["08:20","JR 博多站集合","",["train"]],
+["","糸島一日遊","",["car"],1],
+["午餐","一蘭","",["food"]],
+["18:30","回到博多","",["train"]],
+["19:30","藥院燒肉","已訂位",["food"],1]]},
+{d:"1/19",w:"二",t:"退房・租車去別府",s:"早餐、租車、移動",i:[
+["09:00","青木堂早餐","",["food"]],
+["11:00","退房","行李寄放在博多車站",["walk"]],
+["","吃飯、逛街","",["shop","food"]],
+["16:00","博多租車","租 2 天，1/21 16:00 還車",["car"]],
+["16:00","Cos 出發去機場","19:10 搭 JX841",["air"]],
+["晚上","福岡 → 別府","開車約 2 小時",["car"]],
+["","入住 AMANEK Beppu YULA-RE","停車 600 日圓／晚",["walk"]]]},
+{d:"1/20",w:"三",t:"別府・湯布院",s:"地獄巡禮與溫泉旅館",i:[
+["","別府地獄（海地獄）","",["car","walk"],1],
+["","動物園","",["car"]],
+["","金鱗湖","",["walk"],1],
+["15:00","入住 Yufuin Yubel Hotel","可入住時間 15:00–18:00，一泊二食懷石料理，停車免費",["car"]]]},
+{d:"1/21",w:"四",t:"佐賀・還車",s:"美術館與回博多",i:[
+["","佐賀美術館","",["car"],1],
+["16:30","博多還車","",["car"]],
+["晚上","入住 Via Inn Hakataguchi Ekimae","",["walk"]]]},
+{d:"1/22",w:"五",t:"回家",s:"航班各自出發",i:[
+["11:40","Mori 搭 CI139","",["air"]],
+["19:10","ChingEn 搭 JX841","",["air"]]]}
+];
+const STAY=[
+["1/15–1/19","THE ISA HOTEL TENJIN","福岡天神・4 晚"],
+["1/19","AMANEK Beppu YULA-RE","別府・停車 600 日圓／晚"],
+["1/20","Yufuin Yubel Hotel","湯布院・15:00–18:00 入住・一泊二食懷石料理・停車免費"],
+["1/21","Via Inn Hakataguchi Ekimae","博多口站前"]];
+const L={
+before:["護照效期 6 個月以上","填寫 Visit Japan Web","準備 eSIM 或網路卡","換好日幣現金","購買旅平險","國際駕照＋駕照正本（租車必備）","下載 Google 地圖離線地圖","確認航班與登機證"],
+};
+const PACK=[["證件與錢","護照","國際駕照＋駕照","日幣現金","信用卡","行動電源"],["衣物","保暖外套","發熱衣","圍巾手套","好走的鞋","換洗內衣"],["盥洗與藥品","牙刷牙膏","保養品","常備藥","口罩","暖暖包"],["電子用品","手機充電線","日本轉接頭","相機","耳機"]];
+
+const $=s=>document.querySelector(s);
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+// countdown
+function cd(){
+const t=new Date("2027-01-15T00:00:00+08:00")-new Date();
+if(t<=0){$("#cd").innerHTML="";$("#cdnote").textContent="旅程進行中或已結束，玩得開心！";return}
+const d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4);
+$("#cd").innerHTML=`<div><b>${d}</b><span>天</span></div>`;
+$("#cdnote").textContent="距離出發還有";
+}
+cd();setInterval(cd,30000);
+
+// flights
+$("#flightList").innerHTML=FL.map(([n,c,legs])=>`<div class="card fl"><h3><span class="dot" style="background:${c}"></span>${n}’s Flight</h3>${legs.map(l=>`<div class="leg"><div><small>${l[0]} · ${l[1]}</small><b>${l[2]} → ${l[3]}</b></div><span class="code">${l[4]}</span></div>`).join("")}</div>`).join("");
+
+// days
+let cur=0;
+function showDay(n){
+cur=n;
+document.querySelectorAll("#tabs button").forEach((b,i)=>b.setAttribute("aria-selected",i===n));
+const x=D[n];
+$("#day").innerHTML=`<div class="day-h"><h3>${x.d}（${x.w}）${x.t}</h3><span>Day ${n+1}</span></div><ul class="tl">${x.i.map(e=>`<li class="${e[4]?"must":""}"><div>${e[0]?`<span class="tm">${e[0]}</span>`:""}<b>${e[1]}</b>${e[4]?'<span class="mustb">必去</span>':""}</div><div style="margin-top:2px">${e[3].map(k=>`<span class="tg ${T[k][1]}">${T[k][0]}</span>`).join("")}</div>${e[2]?`<p>${e[2]}</p>`:""}</li>`).join("")}</ul>`;
+const b=document.querySelectorAll("#tabs button")[n];if(b)b.scrollIntoView({inline:"center",block:"nearest"});
+}
+$("#tabs").innerHTML=D.map((x,i)=>`<button role="tab" data-i="${i}">${x.d}<small>${x.w}</small></button>`).join("");
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showDay(+b.dataset.i)});
+// open today's tab if trip is on
+(function(){const s=new Date("2027-01-15T00:00:00+08:00"),n=Math.floor((Date.now()-s)/864e5);showDay(n>=0&&n<D.length?n:0)})();
+
+// stay
+$("#stayList").innerHTML=STAY.map(s=>`<div class="card"><span class="d">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join("");
+
+// checklists
+function checklist(key,items,box){
+const st=ls.get("fk-"+key);
+$(box).innerHTML=items.map((t,i)=>`<li><label><input type="checkbox" data-k="${key}" data-i="${i}" ${st[i]?"checked":""}><span>${t}</span></label></li>`).join("");
+}
+checklist("before",L.before,"#l-before");
+$("#packList").innerHTML=PACK.map((g,gi)=>`<div class="card"><h3>${g[0]}</h3><ul class="ck" id="l-pack${gi}"></ul></div>`).join("");
+PACK.forEach((g,gi)=>checklist("pack"+gi,g.slice(1),"#l-pack"+gi));
+function prog(){
+[["before",[L.before.length],"#p-before"]].forEach(([k,[n],el])=>{const s=ls.get("fk-"+k);$(el).style.width=Math.round(Object.values(s).filter(Boolean).length/n*100)+"%"});
+let tot=0,done=0;PACK.forEach((g,gi)=>{tot+=g.length-1;done+=Object.values(ls.get("fk-pack"+gi)).filter(Boolean).length});
+$("#p-pack").style.width=Math.round(done/tot*100)+"%";
+}
+document.addEventListener("change",e=>{
+const c=e.target;if(!c.matches("input[data-k]"))return;
+const s=ls.get("fk-"+c.dataset.k);s[c.dataset.i]=c.checked;ls.set("fk-"+c.dataset.k,s);prog();
+});
+prog();
+</script>
+</body>
+</html>
